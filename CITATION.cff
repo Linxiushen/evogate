@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use EvoGate, please cite this software and its technical report."
+title: "EvoGate: Auditable Benchmark-Gated Evolution for AI Agent Behavior"
+type: software
+version: 0.2.0
+date-released: 2026-08-05
+license: Apache-2.0
+repository-code: "https://github.com/Linxiushen/evogate"
+url: "https://github.com/Linxiushen/evogate"
+authors:
+  - family-names: "EvoGate Contributors"

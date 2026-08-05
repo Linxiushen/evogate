@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible EvoGate defect
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Include a minimal command and sanitized inputs. Never include credentials or private traces.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: EvoGate and Python versions
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data safety
+      options:
+        - label: I removed API keys, personal data, private tasks, and model credentials.
+          required: true
+

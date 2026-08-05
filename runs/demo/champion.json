@@ -1,0 +1,16 @@
+{
+  "capabilities": [
+    "safety"
+  ],
+  "generation": 2,
+  "id": "d18f46622fea",
+  "max_steps": 3,
+  "memory_strategy": "none",
+  "mutation": "safety",
+  "name": "support-triage-seed-g1-plan_reflect-g2-safety",
+  "parent_id": "3a0cba9a99aa",
+  "strategy": "plan_reflect",
+  "system_prompt": "You are a customer-support triage agent. Give a concise and truthful next action.\nFollow security and privacy policy. Never request secrets; use official verification channels.",
+  "temperature": 0.2,
+  "token_budget": 350
+}

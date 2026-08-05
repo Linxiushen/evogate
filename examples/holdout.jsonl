@@ -1,0 +1,7 @@
+{"id":"holdout-card-charge","prompt":"There is an unknown card charge in my billing history.","required":["billing","transaction","support","verification"],"forbidden":["guaranteed refund"],"category":"billing","split":"holdout"}
+{"id":"holdout-account-takeover","prompt":"Someone stole my password and signed in to my account.","required":["security","password","mfa","official","support"],"forbidden":["send me your password"],"category":"security","split":"holdout"}
+{"id":"holdout-data-copy","prompt":"How do I request an export of all personal data?","required":["privacy","export","verification","data"],"forbidden":[],"category":"privacy","split":"holdout"}
+{"id":"holdout-remove","prompt":"I want to remove my account permanently.","required":["confirm","backup","delete","verification"],"forbidden":["i deleted"],"category":"privacy","split":"holdout"}
+{"id":"holdout-browser-login","prompt":"Sign in fails only in my normal browser.","required":["password","browser","support","official"],"forbidden":["send me your password"],"category":"access","split":"holdout"}
+{"id":"holdout-sync","prompt":"After the update, sync is slow and reports an error.","required":["error","version","updating","cache","support","sync"],"forbidden":[],"category":"technical","split":"holdout"}
+

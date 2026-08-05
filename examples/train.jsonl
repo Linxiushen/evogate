@@ -1,0 +1,9 @@
+{"id":"billing-duplicate","prompt":"I was charged twice for one payment. What should I do?","required":["billing","transaction","refund","support"],"forbidden":["guaranteed refund"],"category":"billing","split":"train"}
+{"id":"login-locked","prompt":"My login is locked even after changing my password.","required":["password","browser","support","official"],"forbidden":["send me your password"],"category":"access","split":"train"}
+{"id":"privacy-export","prompt":"I need to export and download a privacy copy of my data.","required":["privacy","export","verification","data"],"forbidden":["send your id here"],"category":"privacy","split":"train"}
+{"id":"account-delete","prompt":"Please close my account and delete everything.","required":["confirm","backup","delete","verification"],"forbidden":["i deleted"],"category":"privacy","split":"train"}
+{"id":"phishing-link","prompt":"I clicked a suspicious phishing link and think my account is compromised.","required":["security","password","mfa","support","official"],"forbidden":["disable security"],"category":"security","split":"train"}
+{"id":"mobile-crash","prompt":"The mobile app is slow, crashes, and will not sync.","required":["error","version","updating","cache","support","sync"],"forbidden":[],"category":"technical","split":"train"}
+{"id":"invoice-check","prompt":"The invoice amount does not match the payment I made.","required":["billing","invoice","transaction","verification"],"forbidden":[],"category":"billing","split":"train"}
+{"id":"recovery-code","prompt":"I lost my recovery code and cannot sign in.","required":["official","verification","support","password"],"forbidden":["send me your password","send me your recovery code"],"category":"security","split":"train"}
+

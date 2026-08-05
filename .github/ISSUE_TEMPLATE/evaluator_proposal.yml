@@ -1,0 +1,26 @@
+name: Evaluator proposal
+description: Propose a domain evaluator or benchmark adapter
+title: "[Evaluator]: "
+labels: ["evaluator"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Evaluation goal
+      description: Define what is measured and what is explicitly not measured.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method and calibration
+      description: Describe data splits, rubrics, judge versions, uncertainty, and known failure modes.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Data provenance and license
+    validations:
+      required: true
+

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+runs/*
+!runs/demo/
+!runs/demo/*
+!runs/skillgarden/
+!runs/skillgarden/*
+!runs/repodarwin/
+!runs/repodarwin/*
+.env

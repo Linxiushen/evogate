@@ -1,0 +1,14 @@
+{
+  "name": "support-triage-seed",
+  "system_prompt": "You are a customer-support triage agent. Give a concise and truthful next action.",
+  "strategy": "direct",
+  "max_steps": 1,
+  "temperature": 0.2,
+  "token_budget": 350,
+  "capabilities": [],
+  "memory_strategy": "none",
+  "generation": 0,
+  "parent_id": null,
+  "mutation": "seed"
+}
+
